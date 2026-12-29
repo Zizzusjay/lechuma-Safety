@@ -1,0 +1,18 @@
+{
+  "name": "Lechuma Safety Consulting | Empowering Safer Workplaces Through Quality Safety Training",
+  "short_name": "Lechuma Safety Consulting",
+  "description": "Professional occupational health and safety training courses for individuals and organisations.",
+  "start_url": "/",
+  "scope": "/",
+  "display": "standalone",
+  "background_color": "#ffffff",
+  "theme_color": "#0B1F3A",
+  "icons": [
+    {
+      "src": "/favicon.svg",
+      "sizes": "any",
+      "type": "image/svg+xml",
+      "purpose": "any"
+    }
+  ]
+}
